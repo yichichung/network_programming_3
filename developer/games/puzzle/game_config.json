@@ -1,0 +1,27 @@
+{
+  "name": "2-Player Competitive Tetris",
+  "version": "1.0.0",
+  "description": "A competitive 2-player Tetris game where players compete to survive the longest. Send garbage lines to your opponent when you clear multiple lines!",
+  "game_type": "puzzle",
+  "min_players": 2,
+  "max_players": 2,
+  "developer": "dev",
+  "upload_date": "2025-11-30",
+  "features": [
+    "Real-time multiplayer gameplay",
+    "Attack system - send garbage lines to opponent",
+    "Spectator mode support",
+    "Replay functionality"
+  ],
+  "controls": {
+    "move_left": "A / Left Arrow",
+    "move_right": "D / Right Arrow",
+    "rotate": "W / Up Arrow",
+    "soft_drop": "S / Down Arrow",
+    "hard_drop": "Space"
+  },
+  "requirements": {
+    "python": "3.8+",
+    "platform": "Cross-platform (Windows/Linux/macOS)"
+  }
+}

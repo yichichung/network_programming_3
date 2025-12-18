@@ -1,0 +1,34 @@
+{
+  "name": "Color Battle Arena",
+  "version": "1.0.0",
+  "description": "A competitive 3-6 player territory control game! Move around a grid and claim territory with your color. The player who controls the most territory when the game ends wins!",
+  "game_type": "strategy",
+  "min_players": 3,
+  "max_players": 6,
+  "developer": "d",
+  "upload_date": "2025-12-18",
+  "features": [
+    "3-6 player simultaneous gameplay",
+    "Real-time territory control mechanics",
+    "ASCII art visualization",
+    "Turn-based strategic movement",
+    "Live score tracking"
+  ],
+  "controls": {
+    "move_up": "W",
+    "move_down": "S",
+    "move_left": "A",
+    "move_right": "D",
+    "claim_territory": "SPACE"
+  },
+  "gameplay": {
+    "grid_size": "15x15",
+    "game_duration": "30 turns per player",
+    "scoring": "1 point per claimed cell",
+    "objective": "Control the most territory"
+  },
+  "requirements": {
+    "python": "3.8+",
+    "platform": "Cross-platform (Windows/Linux/macOS)"
+  }
+}

@@ -1,0 +1,4 @@
+# Player/Lobby client dependencies
+# Python 3.8+
+
+# Add player client dependencies here

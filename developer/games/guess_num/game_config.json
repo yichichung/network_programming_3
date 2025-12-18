@@ -1,0 +1,29 @@
+{
+  "name": "Number Guessing Battle",
+  "version": "1.0.0",
+  "description": "A 2-player number guessing game where each player takes turns as host and guesser. The host picks a secret number (1-100), and the guesser tries to find it within limited attempts. Features user authentication and statistics tracking.",
+  "game_type": "strategy",
+  "min_players": 2,
+  "max_players": 2,
+  "developer": "d",
+  "upload_date": "2025-11-30",
+  "features": [
+    "Turn-based gameplay (host/guest roles)",
+    "Configurable attempt limits",
+    "User authentication with lobby server",
+    "Win/loss statistics tracking",
+    "Command-line interface"
+  ],
+  "gameplay": {
+    "number_range": "1-100",
+    "default_attempts": 7,
+    "roles": "Players alternate between Host (picks number) and Guesser (finds number)"
+  },
+  "requirements": {
+    "language": "C++17",
+    "compiler": "g++ or clang++",
+    "platform": "POSIX (Linux/macOS)",
+    "dependencies": "POSIX sockets, pthreads"
+  },
+  "compilation": "make or g++ -std=c++17 -pthread guess.cpp -o guess"
+}

@@ -1,0 +1,7 @@
+# Core dependencies for Game Store System
+# Python 3.8+
+
+# For potential GUI games (optional)
+# pygame>=2.5.0
+
+# Add your dependencies here as needed

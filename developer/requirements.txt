@@ -1,0 +1,4 @@
+# Developer client dependencies
+# Python 3.8+
+
+# Add developer client dependencies here

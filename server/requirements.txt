@@ -1,0 +1,4 @@
+# Server-side dependencies
+# Python 3.8+
+
+# Add server-specific dependencies here
